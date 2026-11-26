@@ -1,14 +1,4 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-
 <a name="readme-top"></a>
-
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
 
 <!-- PROJECT LOGO -->
 <br />
@@ -54,6 +44,8 @@ In the front-end system, we plan to design a user-friendly web application that 
 In summary, we plan to deliver a trusted, user-friendly web application for both universities and students to rely on to send and receive transcripts without being worried about how long and how much the request process should take.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+> **Status:** this was a semester design prototype. The front end pages and the blockchain/encryption demo in `Blockchain/` are working, but the server back end was never built (`back_end/` is a placeholder).
 
 ### Built With
 
