@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo</title>
+
+    <!-- Must Include these Links for the NavBar -->
+    <!-- Make sure to add active class for which page you are on -->
+    <link rel="stylesheet" href="../css/demo.css" />
+    <link rel="stylesheet" href="../css/nav_bar.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet" />
+    <script src="../js/demo.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico" />
+    <!-- --------------------------------------- -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init("jBvzh6EBctNvsfkZD");
+      })();
+    </script>
+  </head>
+
+  <body>
+    <header class="nav-div">
+      <img class="logo" src="../images/nav-logo.png" />
+      <div class="hamburger" onclick="openNav()">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li>
+            <a href=""> Transcripts</a>
+          </li>
+          <li>
+            <a href=""> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="background-green">
+        <h3>Want to learn more?</h3>
+      </div>
+      <div class="background-second">
+        <div class="content">
+
+          <p>If you want to know more about Trusting Transcripts please leave your email address below. We will be in contact with more information regarding our project!</p>
+
+          <div class="email-form">
+            <div class="top">
+                <input type="text" placeholder="Full Name" id="name" required />
+                <input type="email" placeholder="Email ID" id="email" required />
+            </div>
+            <br />
+            <br />
+            <button onclick="sendMail()">Send</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

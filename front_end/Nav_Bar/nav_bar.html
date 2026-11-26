@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nav Bar</title>
+
+    <!-- Must Include these Links for the NavBar -->
+    <!-- Make sure to add active class for which page you are on -->
+    <link rel="stylesheet" href="../css/nav_bar.css" />
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet" />
+    <script src="../js/nav_bar.js"></script>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <!-- --------------------------------------- -->
+  </head>
+
+  <body>
+    <header class="nav-div">
+      <img class="logo" src="../images/nav-logo.png" />
+      <div class="hamburger" onclick="openNav()">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li>
+            <a href=""> Transcripts</a>
+          </li>
+          <li>
+            <a href=""> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Used to see navbar against background -->
+    <div style="background-color: black; height: 400px"></div>
+  </body>
+</html>

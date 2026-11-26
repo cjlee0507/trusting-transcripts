@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transcript View</title>
+
+    <!-- Must Include these Links for the NavBar -->
+    <!-- Make sure to add active class for which page you are on -->
+    <link rel="stylesheet" href="../css/transcriptview.css" />
+    <link rel="stylesheet" href="../css/nav_bar.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet" />
+    <script src="../js/transcriptview.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico" />
+    <!-- --------------------------------------- -->
+  </head>
+
+  <body>
+    <header class="nav-div">
+      <img class="logo" src="../images/nav-logo.png" />
+      <div class="hamburger" onclick="openNav()">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li>
+            <a href=""> Transcripts</a>
+          </li>
+          <li>
+            <a href=""> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="background-green">
+        <h3 id="transcriptTitle"></h3>
+      </div>
+      <div class="background-second">
+        <embed src="file_name.pdf" width="800px" height="1070px" id="pdfDisplay"/>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="col-1">
+        <h3>USEFUL LINKS</h3>
+        <a href="#">Home</a>
+        <a href="#">Transcripts</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="col-2">
+        <h3>NEWSLETTER</h3>
+        <form action="">
+          <input type="email" placeholder="Your Email Address" required />
+          <br />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="col-3">
+        <h3>CONTACT</h3>
+        <p>1520 Middle Drive<br />Knoxville, TN 37996</p>
+        <br />
+        <p>trustingtranscripts@gmail.com</p>
+      </div>
+    </div>
+  </body>
+</html>

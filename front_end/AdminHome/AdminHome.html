@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Home</title>
+
+    <!-- Must Include these Links for the NavBar -->
+    <!-- Make sure to add active class for which page you are on -->
+    <link rel="stylesheet" href="../css/adminhome.css" />
+    <link rel="stylesheet" href="../css/nav_bar.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet" />
+    <script src="../js/adminhome.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico" />
+    <!-- --------------------------------------- -->
+  </head>
+
+  <body>
+    <header class="nav-div">
+      <img class="logo" src="../images/nav-logo.png" />
+      <div class="hamburger" onclick="openNav()">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li>
+            <a href=""> Transcripts</a>
+          </li>
+          <li>
+            <a href=""> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="background-green"></div>
+      <div class="background-second"></div>
+    </div>
+
+    <div class="transcript-container">
+      <!-- Show top of page text information on what this page is  -->
+
+      <div class="text-info">
+        <h3>Your Student Transcripts</h3>
+        <p>
+          Here is where you manage transcripts in your database. It enables you
+          to add new transcripts to the database, share them with others, and
+          delete them if necessary. The webpage provides a user-friendly
+          interface for organizing and accessing your transcripts, making it
+          easy to keep track of all the important information. With the ability
+          to add, share, and delete transcripts, this webpage is a valuable tool
+          for anyone looking to efficiently manage their transcripts and keep
+          their database organized.
+        </p>
+        <div class="horizontal_line"></div>
+      </div>
+
+      <div class="transcripts">
+        <!-- Search for specific transcripts -->
+
+        <form onsubmit="event.preventDefault();" role="search">
+          <label for="search">Search for stuff</label>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search..."
+            autofocus
+            required
+          />
+          <button type="submit">Go</button>
+        </form>
+
+        <!-- Add transcript button -->
+
+        <div class="add-transcript">
+          <a href="#">+ Add Transcript</a>
+        </div>
+
+          <div id="scriptHolder"></div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="col-1">
+        <h3>USEFUL LINKS</h3>
+        <a href="#">Home</a>
+        <a href="#">Transcripts</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="col-2">
+        <h3>NEWSLETTER</h3>
+        <form action="">
+          <input type="email" placeholder="Your Email Address" required />
+          <br />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="col-3">
+        <h3>CONTACT</h3>
+        <p>1520 Middle Drive<br />Knoxville, TN 37996</p>
+        <br />
+        <p>trustingtranscripts@gmail.com</p>
+      </div>
+    </div>
+  </body>
+</html>
